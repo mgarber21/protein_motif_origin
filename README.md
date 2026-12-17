@@ -23,7 +23,7 @@ matplotlib 3.10.9, biopython 1.88 and logomaker 0.8.6.
 Run from this folder:
 
 ```bash
-python -u origin_scan.py --out origin_scan_v3_FIMO_w0     # reproduces the results: all 7 pairs in data/combos.tsv
+python -u origin_scan.py --out origin_scan_results     # reproduces the results: all 7 pairs in data/combos.tsv
 python -u origin_scan.py --combos my_pairs.tsv --out my_run
 python origin_scan.py --help
 ```
