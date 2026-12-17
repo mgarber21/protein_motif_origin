@@ -112,3 +112,6 @@ stand-alone uses that need files not included here.
 The 332-species time-calibrated tree is from Shen *et al.* (2018), *Cell* 175:1533–1545,
 [doi:10.1016/j.cell.2018.10.023](https://doi.org/10.1016/j.cell.2018.10.023). Tip names have been updated.
 Please cite that paper if you use the tree.
+
+## Generative AI acknowledgement
+This code was written by/with Claude Science *Beta*
