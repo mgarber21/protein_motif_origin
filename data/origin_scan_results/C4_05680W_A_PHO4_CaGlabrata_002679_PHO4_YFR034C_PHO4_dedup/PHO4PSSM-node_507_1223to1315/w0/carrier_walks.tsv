@@ -1,0 +1,7 @@
+carrier	best_score_bits	best_site	best_rel_position	stop_node_myr	label_at_stop	call_crown_myr	call_fisher_p	origin	inside_origin
+Saccharomyces_uvarum	-17.4937	SSSGTTTTTTTNKNEGVV	0.4949	16.9	restricted	16.9	5.385150870555076e-07	1.0	1.0
+Saccharomyces_kudriavzevii	6.46835	TRRISSATTKTTSSSSEG	0.6677	16.9	restricted	16.9	5.385150870555076e-07	1.0	1.0
+Saccharomyces_mikatae	62.8987	TRRLSPSTTKTNSSEGVV	0.4325	16.9	restricted	16.9	5.385150870555076e-07	1.0	1.0
+Saccharomyces_cerevisiae	27.2532	TRRVSPVTAKTSSSAEGV	0.6645	16.9	restricted	16.9	5.385150870555076e-07	1.0	1.0
+Saccharomyces_paradoxus	66.1772	TRRVSPATTKTNSSEGVV	0.672	16.9	restricted	16.9	5.385150870555076e-07	1.0	1.0
+Candida_mycetangii	-33.2152	TTTSSSSTPTTNGSSLRR	0.6778	0.0	single_vote				

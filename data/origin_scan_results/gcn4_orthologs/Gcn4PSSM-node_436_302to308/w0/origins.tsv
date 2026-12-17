@@ -1,0 +1,2 @@
+origin	crown_myr	stem_myr	sites_in	votes_in	sites_out	votes_out	p_fisher	p_in_chance	label	n_callers	n_absorbed	callers	outside_sites	outside_votes	p_outside_vs_chance	flag_outside_above_chance	source	major_clades	example_species
+1	404.2		268	299	0	0		0.0	deep_origin_precheck	0	0		0	0		False	deep_origin_precheck	all major clades (root)	C. albicans, C. glabrata, S. cerevisiae, K. lactis (+279 more carriers)

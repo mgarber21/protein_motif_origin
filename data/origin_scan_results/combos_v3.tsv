@@ -1,0 +1,6 @@
+fasta	matrix
+fasta/gcn4_orthologs.fasta	matrices_v3/Gcn4PSSM-node_436_302to308.csv
+fasta/gcn4_orthologs.fasta	matrices_v3/Gcn4PSSM-node_436_354to364.csv
+fasta/YCR039C_MATALPHA2.fasta	matrices_v3/MATALPHA2PSSM-node_585_184to194.csv
+fasta/C4_04000W_A_MET4_YNL103W_MET4.fasta	matrices_v3/MET4PSSM-node_585_519to543.csv
+fasta/C4_05680W_A_PHO4_CaGlabrata_002679_PHO4_YFR034C_PHO4_dedup.fasta	matrices_v3/PHO4PSSM-node_507_1223to1315.csv

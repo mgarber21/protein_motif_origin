@@ -1,0 +1,54 @@
+carrier	best_score_bits	best_site	best_rel_position	stop_node_myr	label_at_stop	call_crown_myr	call_fisher_p	origin	inside_origin
+Spathaspora_girioi	-13.7	SSELKLIVET	0.2586	0.0	not_specific				
+Cephaloascus_fragrans	6.07143	SSNIVFNILT	0.6584	196.8	not_specific				
+Vanderwaltozyma_polyspora	25.4	RNEFVFNIVT	0.5695	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Tetrapisispora_iriomotensis	6.45714	PSLLVFNVLT	0.5826	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Tetrapisispora_phaffii	19.7571	NSILVFNVIT	0.5556	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Tetrapisispora_fleetii	27.7286	NRLLVFNVIT	0.5771	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Tetrapisispora_namnaonensis	27.7286	NRLLVFNVIT	0.5771	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Candida_castellii	-0.0428571	KDALVFNIVT	0.5897	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Nakaseomyces_bacillisporus	11.3857	NDALVFNIVT	0.5385	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Candida_glabrata	10.6286	EHEIVFNVVT	0.419	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Candida_bracarensis	22.8571	EKDVVFNVVT	0.5	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Nakaseomyces_delphensis	21.9429	EKDIVFNVVT	0.5	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Candida_nivariensis	9.4	SENIVFNVVT	0.4583	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Saccharomyces_eubayanus	11.1571	ADGLVFNVVT	0.5476	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Saccharomyces_uvarum	11.1571	ADGLVFNVVT	0.2017	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Saccharomyces_mikatae	11.1571	ADGLVFNVVT	0.4633	8.3	not_specific				1.0
+Saccharomyces_cerevisiae	11.1571	ADGLVFNVVT	0.2	8.3	not_specific				1.0
+Saccharomyces_paradoxus	11.1571	ADGLVFNVVT	0.5476	8.3	not_specific				1.0
+Kazachstania_rosinii	10.5857	TDDVIFNVVT	0.5667	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_spencerorum	8.94286	DADYIFNVVT	0.5495	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_kunashirensis	23.0	DSDVVFNVVT	0.5667	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_turicensis	2.05714	EEQVVFNVVT	0.4944	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_viticola	2.07143	DDDAVFNVVT	0.5473	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_africana	-0.828571	DDKTVFNVVT	0.5583	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_intestinalis	1.14286	KEQIVFNVVT	0.5517	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_bromeliacearum	-0.457143	KDRMVFNIVT	0.5517	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_naganishii	5.51429	ENEFVFSVVT	0.5567	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_taianensis	-2.17143	DDPFIFNVVT	0.2288	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_yakushimaensis	-2.2	KESMKFNLIT	0.5213	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_siamensis	5.42857	TSSVIFNIMT	0.2479	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_unispora	15.5714	GKSVIFNIMT	0.35	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_aerobia	15.2286	DSTVKFNIVT	0.5427	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Kazachstania_solicola	5.32857	DNTVRFNIVT	0.5427	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Naumovozyma_castellii	16.2	NPKLVFNILT	0.561	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Naumovozyma_dairenensis	18.0143	NSKYVFNVIT	0.564	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Zygosaccharomyces_rouxii	9.78571	KEGMVFNIVT	0.5556	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Zygosaccharomyces_bisporus	-6.85714	KKDIEFKLVT	0.426	0.0	not_specific				1.0
+Torulaspora_microellipsoides	30.0143	NGSLVFNIVT	0.4839	0.0	not_specific				1.0
+Lachancea_waltii	11.1571	ADGLVFNVVT	0.6425	0.0	not_specific				1.0
+Eremothecium_cymbalariae	8.92857	KCGIIFNVVT	0.5108	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Ashbya_aceri	8.92857	KCGIIFNVVT	0.5882	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Eremothecium_sinecaudum	8.92857	KCGIIFNVVT	0.6	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Eremothecium_coryli	20.3571	NCGIIFNVVT	0.5135	277.2	clade_only_enriched	208.2	3.163931876605257e-08	1.0	1.0
+Wickerhamomyces_bovis	10.1857	ENTLKFNVIT	0.5149	114.9	not_specific				1.0
+Phaffomyces_opuntiae	-6.25714	ETPLKFNVIT	0.3241	0.0	not_specific				1.0
+Barnettozyma_salicaria	12.9	AALFKFNVVT	0.3885	114.9	not_specific				1.0
+Wickerhamomyces_sp._YB_2243	14.7429	GTTFKFNVVT	0.4415	0.0	not_specific				1.0
+Wickerhamomyces_hampshirensis	7.21429	CGSLVFNVLT	0.5246	114.9	not_specific				1.0
+Cyberlindnera_suaveolens	7.18571	NGELLFKVVT	0.6848	48.2	not_specific				1.0
+Cyberlindnera_saturnus	7.18571	NGELLFKVVT	0.5833	48.2	not_specific				1.0
+Cyberlindnera_misumaiensis	6.91429	SSALLFNVVT	0.55	48.2	not_specific				1.0
+Cyberlindnera_maclurae	16.0714	SSSLLFNVVT	0.5909	48.2	not_specific				1.0
+Sporopachydermia_quercuum	-5.68571	DQTLVFDIIT	0.6456	0.0	not_specific				

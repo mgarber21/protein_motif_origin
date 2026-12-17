@@ -1,0 +1,16 @@
+carrier	best_score_bits	best_site	best_rel_position	stop_node_myr	label_at_stop	call_crown_myr	call_fisher_p	origin	inside_origin
+Millerozyma_acaciae	2.13514	DHALVKHDVM	0.117	139.4	restricted	139.4	2.118344078503893e-15	1	
+Debaryomyces_maramus	5.08108	DDDVVKHEEV	0.4567	139.4	restricted	139.4	2.118344078503893e-15	1	
+Scheffersomyces_stipitis	4.31081	EDSLVKKEDL	0.4335	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Spathaspora_passalidarum	31.0946	DEEIVPRDEA	0.4385	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Spathaspora_girioi	31.0946	DEEIVPRDEA	0.4262	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Spathaspora_arborariae	30.0946	EEEIVPRDEA	0.4362	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Spathaspora_gorwiae	9.56757	ATNLVDDEEV	0.4118	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Spathaspora_hagerdaliae	9.56757	ATNLVDDEEV	0.4137	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Candida_sojae	28.9865	DDSLVPREEA	0.4162	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Candida_tropicalis	25.6486	DDALVPREES	0.4123	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Candida_albicans	24.9189	DDALVPREDT	0.4784	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Candida_dubliniensis	29.0676	DDALVPREET	0.486	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Candida_corydali	25.0676	DDAIVPKDEF	0.4854	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Candida_orthopsilosis	30.5135	EDSIVPHDEV	0.4533	102.0	restricted	102.0	5.783257015496738e-19	1	1.0
+Candida_parapsilosis	31.5135	DDSIVPHDEV	0.4725	102.0	restricted	102.0	5.783257015496738e-19	1	1.0

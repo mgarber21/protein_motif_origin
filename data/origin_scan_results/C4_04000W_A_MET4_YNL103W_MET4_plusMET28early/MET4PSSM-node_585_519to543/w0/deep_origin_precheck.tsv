@@ -1,0 +1,6 @@
+split	split_myr	small_side	small_sites	small_votes	p_small_vs_chance	big_side_tips	big_sites	big_votes	p_big_vs_chance	both_sides_enriched	alpha	deepest_flagged
+1	404.2	Lipomycetaceae	0	9	1.0	323	223	263	3.251687921850737e-244	False	0.01	False
+2	383.5	Trigonopsidaceae	0	6	1.0	317	223	257	3.9069683680561205e-249	False	0.01	False
+3	326.0	Dipodascaceae/Trichomonascaceae	3	33	0.22719313042345285	280	220	224	4.940786325788738e-279	False	0.01	False
+4	277.2	Sporopachydermia clade + Alloascoideaceae	0	3	1.0	277	220	221	1.2462932666309886e-284	False	0.01	False
+5	235.1	117-tip clade (4 major clades)	105	105	2.465190328815676e-137	160	115	116	2.654172204608676e-148	True	0.01	True

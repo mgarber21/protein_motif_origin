@@ -1,0 +1,2 @@
+origin	crown_myr	stem_myr	sites_in	votes_in	sites_out	votes_out	p_fisher	p_in_chance	label	n_callers	n_absorbed	callers	outside_sites	outside_votes	p_outside_vs_chance	flag_outside_above_chance	source	major_clades	example_species
+1	16.9	81.7	4	5	1	179	5.385150870555076e-07	3.0000000000000008e-05	restricted	5	0	S. uvarum; S. kudriavzevii; S. mikatae; S. cerevisiae; S. paradoxus	1	179	0.9998970739403882	False	walks	Saccharomycetaceae (7/71 spp.)	S. uvarum, S. mikatae, S. cerevisiae, S. paradoxus (+1 more carriers)
