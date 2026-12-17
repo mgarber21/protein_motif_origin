@@ -44,30 +44,30 @@ Each pair takes a few seconds.
 ## How it works
 
 1. **Scan.** FIMO finds the best site in each protein, using the amino-acid composition of the FASTA as background. The
- site p-value is corrected for the number of positions in the protein (Šidák), then across proteins
- (Benjamini–Hochberg). A protein carries the motif if q < 0.10. With long matrices, weak matches can also pass, so check
- `best_site` and `best_score_bits` in `per_sequence.tsv`.
+   site p-value is corrected for the number of positions in the protein (Šidák), then across proteins
+   (Benjamini–Hochberg). A protein carries the motif if q < 0.10. With long matrices, weak matches can also pass, so check
+   `best_site` and `best_score_bits` in `per_sequence.tsv`.
 2. **Species.** A species carries the motif if any of its proteins does. Species that split less than 5 Myr ago share
- one vote.
+   one vote.
 3. **Deep-origin check.** At each of the five deepest splits along the tree backbone, carriers on both sides are tested
- against a 5% chance rate (binomial). If both sides are enriched (p ≤ 0.01), the deepest such split is reported as
- "at or before X Myr" and step 4 is skipped.
+   against a 5% chance rate (binomial). If both sides are enriched (p ≤ 0.01), the deepest such split is reported as
+   "at or before X Myr" and step 4 is skipped.
 4. **Carrier walks.** Otherwise, the lineage of each carrier is followed towards the root. Each clade on the way is
- tested for more carriers inside than outside (Fisher) and than expected by chance (binomial). A walk stops after two
- added groups in a row without a carrier, and the best-supported clade is kept. The origin is placed on the branch
- leading to that clade, and reported as crown age to stem age.
+   tested for more carriers inside than outside (Fisher) and than expected by chance (binomial). A walk stops after two
+   added groups in a row without a carrier, and the best-supported clade is kept. The origin is placed on the branch
+   leading to that clade, and reported as crown age to stem age.
 
 ## Inputs
 
 - **FASTA** (`data/fasta/`): orthologs of one protein family. The species is read from the prefix of the sequence ID
-(`NaCastelli` in `>NaCastelli_004660`), which must match `Locus_indicator` in the species table. *S. cerevisiae* and
-*C. albicans* systematic names are recognised directly.
+  (`NaCastelli` in `>NaCastelli_004660`), which must match `Locus_indicator` in the species table. *S. cerevisiae* and
+  *C. albicans* systematic names are recognised directly.
 - **Matrix** (`data/matrices/`): CSV with one row per motif position and one column per amino acid. Cells are residue
-probability × column information content, in bits. All-zero rows (alignment gaps) are dropped. Log-odds matrices
-are rejected.
+  probability × column information content, in bits. All-zero rows (alignment gaps) are dropped. Log-odds matrices
+  are rejected.
 - **Pairs table** (`data/combos.tsv`): columns `fasta` and `matrix`, with paths relative to the table.
 - **Tree and species table** (`data/tree/`): Newick tree with branch lengths in units of 100 Myr, and a CSV of species
-names, sequence ID prefixes, clades and colours.
+  names, sequence ID prefixes, clades and colours.
 
 | FASTA | proteins | matrix |
 |---|---|---|
@@ -112,6 +112,3 @@ stand-alone uses that need files not included here.
 The 332-species time-calibrated tree is from Shen *et al.* (2018), *Cell* 175:1533–1545,
 [doi:10.1016/j.cell.2018.10.023](https://doi.org/10.1016/j.cell.2018.10.023). Tip names have been updated.
 Please cite that paper if you use the tree.
-
-## Generative AI acknowledgement
-This tool was built with Claude Science *Beta*
