@@ -107,6 +107,50 @@ Each pair takes a few seconds.
 Only `origin_scan.py` is meant to be run. The other files are libraries for it, and their comments also describe
 stand-alone uses that need files not included here.
 
+## Output folder: `origin_scan_results`
+
+Results of the motif scan (FIMO, matrix as given, q < 0.10) and origin test for seven FASTA and matrix pairs.
+Results are stored as `<protein family>/<motif>/`.
+
+### Top level
+
+| file | content |
+|---|---|
+| `summary.tsv` | one row per pair: proteins scanned, number of carriers, inferred origin and its support |
+| `combos_v3.tsv`, `combos_v3_met28.tsv`, `combos_v3_motif3.tsv` | FASTA and matrix pairs used in each run |
+| `README_batch.txt` | notes on how the batch was assembled |
+
+### In each motif folder
+
+| file | content |
+|---|---|
+| `pwm_w0.png`, `pwm_w0.tsv` | motif logo and scoring matrix (probability, information content and log-odds per residue) |
+| `position_vs_score.png` | best-site score against its relative position in each protein |
+| `w0/per_sequence.tsv` | one row per protein: best site, position, score, p-value, q-value and whether the motif was called |
+| `w0/species_calls.tsv` | one row per species with an ortholog: `motif` (called), `below_cut` (p < 0.05 but not called) or `absent` |
+| `w0/cutoff_plot.png` | ranked best-site scores and q-values |
+| `w0/deep_origin_precheck.tsv` | test for a deep origin at five splits along the tree backbone, starting at the root |
+| `w0/carrier_walks.tsv`, `w0/carrier_walks.png` | clade tests along the lineage of each carrier species; only present when the pre-check found no deep origin |
+| `w0/origins.tsv` | inferred origin: crown and stem age (Myr), carriers inside and outside the clade, p-values and clades included |
+| `w0/origin_tree.png` | species tree with the carriers and the inferred origin marked |
+| `w0/<motif>_w0.meme` | motif file given to FIMO |
+| `w0/manifest.json` | run settings, FIMO version and command, background amino-acid frequencies |
+
+`w0` means the matrix was used as given, with no chemical-class smoothing.
+
+### Motif folders
+
+The description above applies to each of these folders:
+
+| protein | folder | carrier walks |
+|---|---|---|
+| Gcn4, motif 1 | `gcn4_orthologs/Gcn4PSSM-node_436_259to270/` | no |
+| Gcn4, motif 2 | `gcn4_orthologs/Gcn4PSSM-node_436_302to308/` | no |
+| Gcn4, motif 3 | `gcn4_orthologs/Gcn4PSSM-node_436_357to366/` | yes |
+| MATα2 | `YCR039C_MATALPHA2/MATALPHA2PSSM-node_585_184to194/` | yes |
+| Met4 | `C4_04000W_A_MET4_YNL103W_MET4/MET4PSSM-node_585_519to543/` | no |
+| Met4, plus 58 Met28 orthologs from early-branching clades | `C4_04000W_A_MET4_YNL103W_MET4_plusMET28early/MET4PSSM-node_585_519to543/` | no |
+| Pho4 | `C4_05680W_A_PHO4_CaGlabrata_002679_PHO4_YFR034C_PHO4_dedup/PHO4PSSM-node_507_1223to1315/` | yes |
 ## Data source
 
 The 332-species time-calibrated tree is from Shen *et al.* (2018), *Cell* 175:1533–1545,
